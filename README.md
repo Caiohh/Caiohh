@@ -4,7 +4,7 @@
 
 # Olá, sou Caio Teberga
 
-**Desenvolvedor de Software · Automações e Integrações · Fundador da TEBERGA**
+**Desenvolvedor de Software · Automações e Integrações · Fundador da TEBERGA Soluções Digitais**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-241B35?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/caio-teberga-01b03a1a0/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-241B35?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5512991161273)

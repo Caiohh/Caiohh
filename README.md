@@ -67,7 +67,7 @@ Desenvolvo sistemas, sites, automações e integrações para simplificar proces
 
 ### Vamos transformar sua ideia em uma solução digital?
 
-[![Fale com a TEBERGA](https://img.shields.io/badge/Fale_com_a_TEBERGA-7C3AED?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5512991161273)
+[![Fale com TEBERGA](https://img.shields.io/badge/Fale_com_a_TEBERGA-7C3AED?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5512991161273)
 
 <sub>TEBERGA · SOLUÇÕES DIGITAIS</sub>
 

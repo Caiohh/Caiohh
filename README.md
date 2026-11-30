@@ -1,138 +1,74 @@
-
 <div align="center">
 
-# K O S M O S
+<img src="assets/teberga-banner.png" alt="TEBERGA Soluções Digitais — Tecnologia sob medida para o seu negócio" width="100%" />
 
-### SOLUÇÕES DIGITAIS
+# Olá, sou Caio Teberga
 
-**Tecnologia sob medida para o seu negócio.**
+**Desenvolvedor de Software · Automações e Integrações · Fundador da TEBERGA**
 
-<br>
-
-# Olá, sou Caio Teberga!
-
-**Software Developer · Automações e Integrações · Founder of KOSMOS**
-
-<br>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/caio-teberga-01b03a1a0/)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-18181B?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5512991161273)
-[![Email](https://img.shields.io/badge/E--mail-18181B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:caiohenrik2313@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-241B35?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/caio-teberga-01b03a1a0/)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-241B35?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5512991161273)
+[![E-mail](https://img.shields.io/badge/E--mail-241B35?style=for-the-badge&logo=gmail&logoColor=white)](mailto:caiohenrik2313@gmail.com)
 
 </div>
 
----
-
 ## Sobre mim
 
-Sou desenvolvedor de software e fundador da **KOSMOS Soluções Digitais**, com atuação no desenvolvimento de sistemas, automação de processos, integração de tecnologias e análise de dados.
-
-Desenvolvo soluções personalizadas para necessidades reais de negócios, buscando simplificar processos, melhorar a produtividade e facilitar o acesso à informação.
-
-Minha experiência também inclui tecnologia aplicada à gestão hospitalar, desenvolvimento de indicadores gerenciais e integração entre sistemas.
+Desenvolvo sistemas, sites, automações e integrações para simplificar processos e resolver necessidades reais de negócios. Sou fundador da **TEBERGA Soluções Digitais** e também atuo com tecnologia aplicada à gestão hospitalar, dados e indicadores.
 
 ## Áreas de atuação
 
-| Solução | Aplicação |
-| :--- | :--- |
-| Desenvolvimento Web | Sites, landing pages e plataformas digitais |
-| Sistemas personalizados | Aplicações voltadas à gestão e operação |
-| Aplicativos | Soluções mobile para diferentes necessidades |
-| Automação de processos | Redução de tarefas repetitivas e manuais |
-| Inteligência Artificial | Integração de IA em aplicações e processos |
-| Integrações e APIs | Comunicação entre sistemas e serviços |
-| Dados e indicadores | Dashboards, relatórios e análise de informações |
-
----
+| Desenvolvimento | Automação e inteligência | Dados e integração |
+| :--- | :--- | :--- |
+| Sites e landing pages | Automação de processos | Bancos de dados |
+| Sistemas web | IA aplicada | Dashboards e indicadores |
+| Aplicativos | Geração de relatórios | APIs e integrações |
 
 ## Stack tecnológica
 
-### Desenvolvimento Front-end
+**Front-end**
 
 ![Front-end](https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap&theme=dark)
 
-### Desenvolvimento Back-end
+**Back-end e dados**
 
-![Back-end](https://skillicons.dev/icons?i=python,php,nodejs,nestjs&theme=dark)
+![Back-end](https://skillicons.dev/icons?i=python,php,nodejs,nestjs,postgres,mysql&theme=dark)
+![SQL Server](https://img.shields.io/badge/SQL_Server-241B35?style=flat-square)
 
-### Bancos de dados
+**Ferramentas e infraestrutura**
 
-![Database](https://skillicons.dev/icons?i=postgres,mysql&theme=dark)
-![SQL Server](https://img.shields.io/badge/SQL_Server-18181B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Ferramentas](https://skillicons.dev/icons?i=git,github,linux,vscode,figma,netlify&theme=dark)
 
-### Automação e integrações
-
-![n8n](https://img.shields.io/badge/n8n-18181B?style=for-the-badge&logo=n8n&logoColor=white)
-![UiPath](https://img.shields.io/badge/UiPath-18181B?style=for-the-badge&logo=uipath&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-18181B?style=for-the-badge)
-![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-18181B?style=for-the-badge)
-
-### Ferramentas e infraestrutura
-
-![Tools](https://skillicons.dev/icons?i=git,github,linux,vscode,figma,netlify&theme=dark)
-
-![Apache](https://img.shields.io/badge/Apache-18181B?style=for-the-badge&logo=apache&logoColor=white)
-![XAMPP](https://img.shields.io/badge/XAMPP-18181B?style=for-the-badge&logo=xampp&logoColor=white)
-
----
+![n8n](https://img.shields.io/badge/n8n-241B35?style=flat-square&logo=n8n&logoColor=C4B5FD)
+![UiPath](https://img.shields.io/badge/UiPath-241B35?style=flat-square&logo=uipath&logoColor=C4B5FD)
+![Apache](https://img.shields.io/badge/Apache-241B35?style=flat-square&logo=apache&logoColor=C4B5FD)
+![REST API](https://img.shields.io/badge/REST_API-241B35?style=flat-square)
 
 ## Projetos em destaque
 
-### KOSMOS Soluções Digitais
-
-Desenvolvimento de sites, sistemas, automações e soluções tecnológicas personalizadas para negócios.
-
-### Sunday AI
-
-Assistente pessoal para Android, projetado para integrar inteligência artificial, organização de tarefas, agenda e comandos por voz.
-
-### BaitaTrampo
-
-Plataforma digital desenvolvida para conectar profissionais prestadores de serviços a potenciais clientes.
-
-### Healthcare Solutions
-
-Desenvolvimento de soluções voltadas à gestão hospitalar, incluindo:
-
-- Dashboards e indicadores assistenciais.
-- Sistemas de gestão e consulta de informações.
-- Automação de processos internos.
-- Integrações entre sistemas e bancos de dados.
-
-### Sistemas de relatórios técnicos
-
-Soluções para padronização e geração automatizada de relatórios, incluindo registros fotográficos e exportação em PDF.
-
----
+| Projeto | Proposta |
+| :--- | :--- |
+| **TEBERGA Soluções Digitais** | Sites, sistemas e soluções digitais sob medida. |
+| **Sunday AI** | Assistente pessoal Android com integração de IA, em desenvolvimento. |
+| **BaitaTrampo** | Plataforma de conexão entre profissionais e clientes. |
+| **Soluções hospitalares** | Indicadores, sistemas internos e automações assistenciais. |
+| **Relatórios técnicos** | Geração padronizada de documentos e registros fotográficos em PDF. |
 
 ## GitHub Analytics
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Caiohh&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9&include_all_commits=true" alt="GitHub Stats" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Caiohh&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8" alt="Top Languages" />
-
+<img height="155" src="https://github-readme-stats.vercel.app/api?username=Caiohh&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=A78BFA&amp;icon_color=A78BFA&amp;text_color=C9D1D9" alt="Estatísticas do GitHub" />
+<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Caiohh&amp;layout=compact&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=A78BFA&amp;text_color=C9D1D9&amp;langs_count=6" alt="Linguagens dos repositórios" />
 </div>
-
----
-
-## KOSMOS Soluções Digitais
-
-Desenvolvemos soluções tecnológicas de acordo com as necessidades de cada negócio, desde a presença digital até a automação de operações e processos internos.
-
-**Tem um projeto ou processo que precisa de uma solução tecnológica?**
-
-[![Entre em contato](https://img.shields.io/badge/Entre_em_contato-7C3AED?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5512991161273)
 
 ---
 
 <div align="center">
 
-**K O S M O S**
+### Vamos transformar sua ideia em uma solução digital?
 
-SOLUÇÕES DIGITAIS
+[![Fale com a TEBERGA](https://img.shields.io/badge/Fale_com_a_TEBERGA-7C3AED?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5512991161273)
 
-<sub>Tecnologia sob medida para o seu negócio.</sub>
+<sub>TEBERGA · SOLUÇÕES DIGITAIS</sub>
 
 </div>

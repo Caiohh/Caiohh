@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/teberga-banner.png" alt="TEBERGA Soluções Digitais — Tecnologia sob medida para o seu negócio" width="100%" />
+<img src="teberga-banner.png" alt="TEBERGA Soluções Digitais — Tecnologia sob medida para o seu negócio" width="100%" />
 
 # Olá, sou Caio Teberga
 
